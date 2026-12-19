@@ -4,7 +4,9 @@
 - Storage
 - Plantilla de respaldo
 - configuración de clave 
-
+- Imagenes descargadas
+- itinerario personal 
+  
 ## organización:
 Estructura organizada detalladamente por divisiones por subcarpeta para que el desarrollador tenga la facilidad y movilidad absoluta de los archivos.
 
