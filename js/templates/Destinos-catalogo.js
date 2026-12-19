@@ -7,7 +7,8 @@ const DESTINOS = {
     paisApi: 'Spain',
     cca2: 'es',
     wiki: 'Madrid',
-    imagen: 'https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1200&q=85',
+    imagen: 'https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Madrid.jpg',
     intro: 'Historia, arquitectura y cultura en uno de los destinos más visitados de Europa.',
     sobre: 'Descubre la historia y los espacios monumentales de Madrid.'
   },
@@ -19,7 +20,8 @@ const DESTINOS = {
     paisApi: 'Colombia',
     cca2: 'co',
     wiki: 'Cartagena de Indias',
-    imagen: 'https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=85',
+    imagen: 'https://images.unsplash.com/photo-1583531352515-8884af319dc1?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Cartagena.jpg',
     intro: 'Calles coloridas, arquitectura colonial y paisajes junto al mar Caribe.',
     sobre: 'Una ciudad amurallada con mucha historia frente al mar.'
   },
@@ -31,7 +33,8 @@ const DESTINOS = {
     paisApi: 'France',
     cca2: 'fr',
     wiki: 'París',
-    imagen: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=85',
+    imagen: 'https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Paris.jpg',
     intro: 'Una ciudad icónica con museos, monumentos y cafés encantadores.',
     sobre: 'Arte, gastronomía y monumentos reconocidos en todo el mundo.'
   },
@@ -43,7 +46,8 @@ const DESTINOS = {
     paisApi: 'Italy',
     cca2: 'it',
     wiki: 'Roma',
-    imagen: 'https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=85',
+    imagen: 'https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Roma.jpg',
     intro: 'Ruinas antiguas, plazas y una tradición gastronómica reconocida.',
     sobre: 'Una ciudad donde la historia antigua convive con la vida moderna.'
   },
@@ -55,7 +59,8 @@ const DESTINOS = {
     paisApi: 'Mexico',
     cca2: 'mx',
     wiki: 'Ciudad de México',
-    imagen: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=85',
+    imagen: 'https://images.unsplash.com/photo-1518659526054-190340b32735?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Mexico.jpg',
     intro: 'Museos, barrios llenos de vida y una gastronomía diversa.',
     sobre: 'Una capital enorme con cultura, museos y sabores únicos.'
   },
@@ -67,7 +72,8 @@ const DESTINOS = {
     paisApi: 'Japan',
     cca2: 'jp',
     wiki: 'Tokio',
-    imagen: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=85',
+    imagen: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Tokio.jpg',
     intro: 'Una combinación fascinante de cultura, diseño y vida urbana.',
     sobre: 'Tradición y tecnología conviven en una de las ciudades más grandes del mundo.'
   },
@@ -79,7 +85,8 @@ const DESTINOS = {
     paisApi: 'Russia',
     cca2: 'ru',
     wiki: 'Moscú',
-    imagen: 'https://static.wixstatic.com/media/7d15b6_855e18c40cb34a4ebcb40eb3475f30d8~mv2.jpg/v1/fill/w_568,h_370,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/7d15b6_855e18c40cb34a4ebcb40eb3475f30d8~mv2.jpg',
+    imagen: 'https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Moscu.jpg',
     intro: 'Catedrales históricas, plazas monumentales y una rica herencia cultural.',
     sobre: 'Explora la Plaza Roja, el Kremlin y la arquitectura única de la capital rusa.'
   },
@@ -91,7 +98,8 @@ const DESTINOS = {
     paisApi: 'Brazil',
     cca2: 'br',
     wiki: 'Río de Janeiro',
-    imagen: 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/e4/12/c9/visao-privilegiada.jpg?w=600&h=400&s=1',
+    imagen: 'https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Brasil.jpg',
     intro: 'Playas famosas, montañas verdes y el ritmo vibrante de Sudamérica.',
     sobre: 'Conoce el Cristo Redentor, Copacabana y los paisajes naturales de Río. Información esencial organizada para tu próximo viaje.'
   },
@@ -103,7 +111,8 @@ const DESTINOS = {
     paisApi: 'Canada',
     cca2: 'ca',
     wiki: 'Toronto',
-    imagen: 'https://pohcdn.com/sites/default/files/styles/big_gallery_image/public/text_gallery/Toronto-4.jpg',
+    imagen: 'https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/Toronto.jpg',
     intro: 'Modernidad, diversidad cultural y vistas impresionantes junto al lago Ontario.',
     sobre: 'Descubre la Torre CN, sus barrios multiculturales y su cercanía a las Cataratas del Niágara.'
   },
@@ -115,7 +124,8 @@ const DESTINOS = {
     paisApi: 'United Kingdom',
     cca2: 'gb',
     wiki: 'Londres',
-    imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XDBjafBVJ1-Vh9rUk7bLckMRKQasYrjxCYK1T3MMw7vES4A_yuS8a96W&s=10',
+    imagen: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=85',
+    imagenRespaldo: '../img/cards/londres.jpg',
     intro: 'Historia real, museos gratuitos y arquitectura moderna a orillas del Támesis.',
     sobre: 'Recorre el Big Ben, el Puente de la Torre y los parques reales en una de las capitales más influyentes del mundo.'
   }
