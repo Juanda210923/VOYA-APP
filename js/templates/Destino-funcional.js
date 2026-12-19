@@ -1,13 +1,13 @@
-// Completa ficheros de plantilla:
+//Completa ficheros de plantilla:
 (function () {
 
 
-  // 1. Leer el ID de la URL. Ej.: destino.html?id=paris  ->  'paris'
+  //Leer el ID y usar la plantilla:
   const parametros = new URLSearchParams(window.location.search);
   const id = parametros.get('id');
   
   
-  // para que la página nunca quede vacía.
+  //para que la página nunca devuelva un vacío.
   let destino = DESTINOS[id];
   if (!destino) {
     console.warn('Destino no encontrado: "' + id + '". Se muestra Madrid.');
@@ -15,7 +15,7 @@
   }
 
 
-  //Funciones pequeñas para no repetir:
+  //Funciones pequeña:
   function poner(idElemento, texto) {
     const el = document.getElementById(idElemento);
     if (el) el.textContent = texto;
@@ -41,5 +41,13 @@
   ponerAtributo('dest-flag', 'alt', 'Bandera de ' + destino.pais);
   ponerAtributo('dest-image', 'src', destino.imagen);
   ponerAtributo('dest-image', 'alt', 'Vista de ' + destino.ciudad);
+
+  //respaldo de imágenes:
+  const foto = document.getElementById('dest-image');
+  if (foto && destino.imagenRespaldo) {
+    foto.addEventListener('error', function () {
+      if (!foto.src.endsWith(destino.imagenRespaldo.replace('..', ''))) foto.src = destino.imagenRespaldo;
+    }, { once: true });
+  }
 
 })();
